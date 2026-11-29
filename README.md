@@ -58,3 +58,14 @@ Mac용 로컬 서명 앱은 `desktop` 폴더에서 `npm run tauri build -- --bun
 Rust 코어의 시작점은 `src/lib.rs`, 브라우저에서 표지를 추출하는 코드는 `src/cover.js`, 시간과 입력을 제어하는 코드는 `src/motion.js`, 녹화·인코딩은 `src/motion.rs`, PowerPoint 작성 코드는 `src/powerpoint.rs`다.
 
 실제 PowerPoint의 슬라이드 쇼에서는 발표 시작 시 표지 영상이 자동 반복되는지, 음소거와 영상 위 제목이 유지되는지, 영상과 제목을 각각 선택해 편집할 수 있는지를 확인한다. 이 확인은 파일 형식 검사와 별도다.
+
+## 라이선스
+
+이 프로젝트의 코드는 다음 두 라이선스 중 하나를 골라 사용할 수 있다.
+
+- Apache License 2.0 ([LICENSE-APACHE](LICENSE-APACHE))
+- MIT License ([LICENSE-MIT](LICENSE-MIT))
+
+별도로 밝히지 않는 한, 이 프로젝트에 기여하려고 제출한 내용은 Apache-2.0 정의에 따라 추가 조건 없이 위 이중 라이선스로 제공되는 것으로 본다.
+
+Windows 배포본에 함께 들어 있는 FFmpeg와 x264는 GPLv2 이상으로 배포된다. 해당 라이선스 전문과 소스는 배포본의 `third-party` 폴더에 있다.

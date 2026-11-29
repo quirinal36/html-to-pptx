@@ -3,6 +3,7 @@ name = "html-to-pptx"
 version = "0.2.1"
 edition = "2024"
 rust-version = "1.93"
+license = "MIT OR Apache-2.0"
 description = "Export local HTML presentations to PowerPoint with editable covers and recorded motion"
 
 [dependencies]

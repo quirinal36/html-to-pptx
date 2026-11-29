@@ -3,6 +3,7 @@ name = "html-to-pptx-desktop"
 version = "0.2.1"
 edition = "2024"
 rust-version = "1.93"
+license = "MIT OR Apache-2.0"
 
 [build-dependencies]
 tauri-build = { version = "2", features = [] }
