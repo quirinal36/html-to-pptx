@@ -4,6 +4,15 @@ on:
   push:
     tags: ['v*']
   workflow_dispatch:
+    inputs:
+      platform:
+        description: Platform to build (manual runs do not publish)
+        type: choice
+        default: all
+        options:
+          - all
+          - windows-x64
+          - macos-universal
 
 permissions:
   contents: read
@@ -17,7 +26,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        platform: [windows-x64, macos-universal]
+        platform: ${{ github.event.inputs.platform == 'macos-universal' && fromJSON('["macos-universal"]') || github.event.inputs.platform == 'windows-x64' && fromJSON('["windows-x64"]') || fromJSON('["windows-x64", "macos-universal"]') }}
     runs-on: macos-15-intel
     timeout-minutes: 120
     steps:

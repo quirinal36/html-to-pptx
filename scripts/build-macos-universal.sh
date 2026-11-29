@@ -6,7 +6,7 @@ project=$(pwd)
 rustup target add aarch64-apple-darwin x86_64-apple-darwin
 (cd desktop && npm ci && npm run tauri build -- --target universal-apple-darwin --bundles app -- --locked)
 app="$project/target/universal-apple-darwin/release/bundle/macos/HTML to PowerPoint.app"
-lipo -verify_arch x86_64 arm64 "$app/Contents/MacOS/html-to-pptx-desktop"
+lipo "$app/Contents/MacOS/html-to-pptx-desktop" -verify_arch x86_64 arm64
 codesign --verify --deep --strict "$app"
 version=$(node -p "require('./desktop/src-tauri/tauri.conf.json').version")
 destination="$project/dist/macos-universal"
