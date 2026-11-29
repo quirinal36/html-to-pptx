@@ -51,6 +51,7 @@ trap 'rm -rf "$stage"' EXIT
 app="$stage/HTML to PowerPoint"
 licenses="$app/third-party"
 mkdir -p "$licenses/media-sources" "$app/media-tools"
+cp LICENSE-MIT LICENSE-APACHE "$app/"
 cp "$release/html-to-pptx-desktop.exe" "$app/HTML to PowerPoint.exe"
 cp "$release/html-to-pptx.exe" "$release/WebView2Loader.dll" "$toolchain/x86_64-w64-mingw32/bin/libunwind.dll" "$app/"
 cp "$work/media-prefix/bin/"*.exe "$work/media-prefix/bin/"*.dll "$app/media-tools/"

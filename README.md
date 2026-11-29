@@ -4,6 +4,8 @@
 
 ## 데스크톱 앱
 
+Windows 설치 파일·포터블 ZIP과 Intel/Apple Silicon 공용 Mac 앱은 [GitHub Releases](https://github.com/quirinal36/html-to-pptx/releases/latest)에서 받는다. Mac 앱은 Apple 공증이 없는 배포본이며, 전체 발표 변환에는 FFmpeg를 별도 설치한다.
+
 1. Windows 10·11의 Intel·AMD 64비트 PC에서는 `dist/windows-x64`의 **-setup.exe**를 실행하고 시작 메뉴에서 **HTML to PowerPoint**를 연다. 설치 없이 쓰려면 **-portable.zip**을 폴더에 모두 푼 뒤 **HTML to PowerPoint.exe**를 실행한다. Mac에서는 배포 폴더의 **HTML to PowerPoint.app**을 연다.
 2. **파일 선택**에서 시작 HTML을 고른다. 사진·영상이 형제 또는 상위 폴더에 있다면 **폴더 선택**에서 모든 자료가 들어 있는 공통 상위 폴더를 고른다.
 3. **전체 발표** 또는 **표지만**을 고른 뒤 **PPTX로 저장**을 누른다. 현재 녹화 중인 원본 장 번호와 클릭 단계가 표시된다. 결과에서 원본 장 수와 생성된 슬라이드 수를 확인할 수 있다. 파일을 찾지 못했을 때는 표시된 경로를 확인하고 프로젝트 폴더를 바꿔 다시 저장한다.
@@ -58,6 +60,12 @@ Mac용 로컬 서명 앱은 `desktop` 폴더에서 `npm run tauri build -- --bun
 Rust 코어의 시작점은 `src/lib.rs`, 브라우저에서 표지를 추출하는 코드는 `src/cover.js`, 시간과 입력을 제어하는 코드는 `src/motion.js`, 녹화·인코딩은 `src/motion.rs`, PowerPoint 작성 코드는 `src/powerpoint.rs`다.
 
 실제 PowerPoint의 슬라이드 쇼에서는 발표 시작 시 표지 영상이 자동 반복되는지, 음소거와 영상 위 제목이 유지되는지, 영상과 제목을 각각 선택해 편집할 수 있는지를 확인한다. 이 확인은 파일 형식 검사와 별도다.
+
+## GitHub Releases 배포
+
+버전은 루트와 데스크톱의 Cargo.toml, desktop/package.json·package-lock.json, desktop/src-tauri/tauri.conf.json 및 Cargo.lock에서 함께 관리한다. 해당 버전과 일치하는 `v0.2.1` 형태의 태그를 push하면 `.github/workflows/release.yml`이 Windows x64와 macOS 범용 앱을 빌드한다. 두 빌드가 모두 성공하면 설치 파일, ZIP 및 SHA-256 체크섬을 Release에 공개한다. 수동 workflow 실행은 파일 검증용이며 Release를 게시하지 않는다.
+
+Mac 범용 앱만 로컬에서 만들려면 macOS에서 `sh scripts/build-macos-universal.sh`를 실행한다.
 
 ## 라이선스
 
