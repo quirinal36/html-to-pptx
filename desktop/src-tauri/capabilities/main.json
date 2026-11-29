@@ -1,0 +1,6 @@
+{
+  "identifier": "main",
+  "description": "Local file and folder pickers for the bundled main window.",
+  "windows": ["main"],
+  "permissions": ["core:default", "dialog:allow-open", "dialog:allow-save"]
+}

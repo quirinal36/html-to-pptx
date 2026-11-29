@@ -1,0 +1,13 @@
+[package]
+name = "html-to-pptx-desktop"
+version = "0.2.1"
+edition = "2024"
+rust-version = "1.93"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+html-to-pptx = { path = "../.." }
+tauri = { version = "~2.12", features = [] }
+tauri-plugin-dialog = "2"

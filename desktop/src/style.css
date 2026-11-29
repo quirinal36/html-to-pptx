@@ -1,0 +1,37 @@
+:root{font-family:Inter,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:#202b2b;background:#f6f7f3;font-synthesis:none}
+*{box-sizing:border-box}
+body{margin:0}
+main{margin:auto;max-width:760px;padding:34px clamp(24px,6vw,50px) 25px}
+.mark{position:relative;width:42px;height:34px;margin-bottom:20px}
+.mark i,.mark b{position:absolute;width:32px;height:24px;border-radius:4px;display:block}
+.mark i{top:8px;left:1px;background:#a7c9ad}
+.mark b{top:1px;left:9px;background:#194a3f;border:2px solid #f6f7f3}
+.mark b::after{content:"";width:12px;height:2px;position:absolute;left:6px;bottom:5px;background:#deeedc}
+h1,h2,p{margin:0}
+h1{font-size:clamp(26px,5vw,36px);font-weight:700;letter-spacing:-.055em;line-height:1.2}
+header p,.hint,.field p{color:#596561;font-size:14px;line-height:1.65}
+header p{margin-top:12px}
+.inputs{margin-top:26px;border:1px solid #cbd2ca;background:#fff;border-radius:12px;overflow:hidden}
+.field{display:flex;align-items:center;gap:16px;justify-content:space-between;padding:17px 20px}
+.field+.field{border-top:1px solid #dfe4dd}
+.field-text{min-width:0}
+h2{font-size:15px;font-weight:650}
+.field p{margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:13px}
+button{font:inherit;cursor:pointer}
+.field button{white-space:nowrap;background:#fbfcf9;color:#25443a;border:1px solid #bcc8bb;border-radius:6px;padding:7px 13px;font-size:13px;font-weight:600}
+.field button:not(:disabled):hover{background:#eef3eb}
+button:focus-visible{outline:3px solid #38795b;outline-offset:3px}
+button:disabled{cursor:default}
+.hint{margin:9px 2px 0;font-size:12px}
+footer{margin-top:27px;display:flex;align-items:center;gap:15px}
+.export{display:flex;align-items:center;gap:34px;padding:12px 17px;border:0;border-radius:7px;color:white;background:#18543f;font-size:15px;font-weight:650}
+.export:not(:disabled):hover{background:#103f31}
+.export:disabled{background:#dce2db;color:#59695f}
+.format{font:12px "SFMono-Regular",Consolas,monospace;color:#63716a}
+.status{margin-top:18px;font-size:13px}
+.error,.success{padding:12px 16px;border-radius:7px;white-space:pre-line;overflow-wrap:anywhere;line-height:1.5}
+.error{background:#f6e9e3;color:#81361f}
+.success{background:#e5eee3;color:#284c37}
+.success small{color:#52675b}
+
+fieldset{display:flex;gap:22px;margin:20px 0 0;padding:0;border:0;color:#25443a;font-size:14px}legend{font-weight:650;padding:0 0 7px;color:#202b2b}fieldset label{display:inline-flex;align-items:center;gap:6px;cursor:pointer}input[type=radio]{accent-color:#18543f;margin:0}.working{color:#315a47}
