@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OfficeApp xmlns="http://schemas.microsoft.com/office/appforoffice/1.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="ContentApp">
+ <Id>3161a5f6-3992-5f6a-a9df-4b0045b365c2</Id><Version>1.0.0.0</Version><ProviderName>AI 자동화 실습</ProviderName><DefaultLocale>ko-KR</DefaultLocale>
+ <DisplayName DefaultValue="14 · 인구 피라미드"/><Description DefaultValue="Cloudflare 공개 실습 · 로컬 서버 없이 사용하는 PowerPoint 콘텐츠 추가 기능"/>
+ <IconUrl DefaultValue="https://ai-interactive-lab.turboguy36.workers.dev/icon.png"/><SupportUrl DefaultValue="https://ai-interactive-lab.turboguy36.workers.dev/"/>
+ <Hosts><Host Name="Presentation"/></Hosts>
+ <DefaultSettings><SourceLocation DefaultValue="https://ai-interactive-lab.turboguy36.workers.dev/population?embed=1"/><RequestedWidth>960</RequestedWidth><RequestedHeight>540</RequestedHeight></DefaultSettings>
+ <Permissions>Restricted</Permissions><AllowSnapshot>true</AllowSnapshot>
+</OfficeApp>

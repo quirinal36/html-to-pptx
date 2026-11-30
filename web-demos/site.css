@@ -1,0 +1,5 @@
+.pages{gap:8px}.pages button{font-size:14px;padding:0 16px}.notes p{white-space:pre-line}.notes h2{color:#e7eeff}.hint{white-space:nowrap}.toolbar{gap:12px;flex-wrap:wrap}.viewport{border-radius:12px}.controls{flex-wrap:wrap}.embed header,.embed .toolbar,.embed .notes,.embed footer{display:none}.embed main{padding:0;max-width:none}.embed .viewport{position:fixed;inset:0;width:100vw;height:100dvh;aspect-ratio:auto;border:0;border-radius:0}.embed .stage{top:50%;left:50%;transform:translate(-50%,-50%) scale(var(--scale))!important}@media(max-width:750px){.toolbar{display:block}.pages{display:grid;grid-template-columns:1fr 1fr}.hint{display:none}.controls button{padding:0 12px}.notes{min-height:0}header{gap:12px}h1{font-size:19px}}
+html:has(body.embed),body.embed{height:100%;overflow:hidden;background:#090e1b}
+
+/* Center scaling around the stage center, including Office WebView resizing. */
+.embed .stage,.fullscreen .stage{transform-origin:center center}

@@ -1,0 +1,19 @@
+{
+  "name": "population-powerpoint-content-addin",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build": "node build.cjs",
+    "serve": "node server.cjs",
+    "certs": "office-addin-dev-certs install",
+    "validate": "office-addin-manifest validate manifest.xml",
+    "start": "office-addin-debugging start manifest.xml desktop --no-debug --no-live-reload --dev-server \"node server.cjs\" --dev-server-port 3443",
+    "stop": "office-addin-debugging stop manifest.xml"
+  },
+  "devDependencies": {
+    "office-addin-debugging": "7.0.1",
+    "office-addin-dev-certs": "3.0.1",
+    "office-addin-manifest": "3.0.1",
+    "playwright": "^1.65.1"
+  }
+}

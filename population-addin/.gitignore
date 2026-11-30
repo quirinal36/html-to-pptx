@@ -1,0 +1,5 @@
+node_modules/
+public/
+*.log
+~$*
+기존작업-보존-*.pptx

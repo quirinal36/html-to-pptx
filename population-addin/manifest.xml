@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OfficeApp xmlns="http://schemas.microsoft.com/office/appforoffice/1.1"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="ContentApp">
+  <Id>962a68c8-05b2-490a-bda1-fbd5483288d9</Id>
+  <Version>1.0.0.0</Version>
+  <ProviderName>AI 자동화 실습</ProviderName>
+  <DefaultLocale>ko-KR</DefaultLocale>
+  <DisplayName DefaultValue="인구 피라미드 실습"/>
+  <Description DefaultValue="연도와 연령을 조절하는 KOSIS 인구 피라미드 · 내 컴퓨터 시험용"/>
+  <IconUrl DefaultValue="https://localhost:3443/icon.png"/>
+  <SupportUrl DefaultValue="https://learn.microsoft.com/office/dev/add-ins/design/content-add-ins"/>
+  <Hosts><Host Name="Presentation"/></Hosts>
+  <DefaultSettings>
+    <SourceLocation DefaultValue="https://localhost:3443/index.html"/>
+    <RequestedWidth>960</RequestedWidth>
+    <RequestedHeight>540</RequestedHeight>
+  </DefaultSettings>
+  <Permissions>Restricted</Permissions>
+  <AllowSnapshot>true</AllowSnapshot>
+</OfficeApp>
